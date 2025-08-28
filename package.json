@@ -13,7 +13,8 @@
         "build-only": "vite build",
         "type-check": "vue-tsc --build",
         "lint": "eslint",
-        "lint:fix": "eslint --fix"
+        "lint:fix": "eslint --fix",
+        "commit": "cz"
     },
     "dependencies": {
         "@tailwindcss/vite": "^4.1.11",
@@ -31,6 +32,7 @@
         "@types/node": "^22.16.5",
         "@vitejs/plugin-vue": "^6.0.1",
         "@vue/tsconfig": "^0.7.0",
+        "commitizen": "^4.3.1",
         "eslint": "^9.34.0",
         "lint-staged": "^16.1.5",
         "npm-run-all2": "^8.0.4",
