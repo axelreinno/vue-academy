@@ -14,7 +14,8 @@
         "type-check": "vue-tsc --build",
         "lint": "eslint",
         "lint:fix": "eslint --fix",
-        "commit": "cz"
+        "commit": "cz",
+        "prepare": "husky"
     },
     "dependencies": {
         "@tailwindcss/vite": "^4.1.11",
@@ -33,7 +34,9 @@
         "@vitejs/plugin-vue": "^6.0.1",
         "@vue/tsconfig": "^0.7.0",
         "commitizen": "^4.3.1",
+        "cz-conventional-changelog": "^3.3.0",
         "eslint": "^9.34.0",
+        "husky": "^9.1.7",
         "lint-staged": "^16.1.5",
         "npm-run-all2": "^8.0.4",
         "simple-git-hooks": "^2.13.1",
@@ -43,10 +46,12 @@
         "vite-plugin-vue-devtools": "^8.0.0",
         "vue-tsc": "^3.0.4"
     },
-    "simple-git-hooks": {
-        "pre-commit": "pnpm lint-staged"
-    },
     "lint-staged": {
         "*": "eslint --fix"
+    },
+    "config": {
+        "commitizen": {
+            "path": "cz-conventional-changelog"
+        }
     }
 }
