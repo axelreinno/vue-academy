@@ -5,6 +5,7 @@ import vue from '@vitejs/plugin-vue';
 import VueRouter from 'unplugin-vue-router/vite';
 import { defineConfig } from 'vite';
 import vueDevTools from 'vite-plugin-vue-devtools';
+import Layouts from 'vite-plugin-vue-layouts';
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -13,6 +14,9 @@ export default defineConfig({
         vueDevTools(),
         tailwindcss(),
         VueRouter(),
+        Layouts({
+            layoutsDirs: 'src/components/layouts',
+        }),
     ],
     resolve: {
         alias: {

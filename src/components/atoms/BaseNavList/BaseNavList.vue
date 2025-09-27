@@ -1,0 +1,7 @@
+<template>
+    <ul
+        class="pt-5 mt-5 space-y-2 border-t border-gray-200 dark:border-gray-700"
+    >
+        <slot />
+    </ul>
+</template>
